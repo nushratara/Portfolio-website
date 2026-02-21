@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Portfolio-website/static/css/main.815cbb54.css",
+    "main.js": "/Portfolio-website/static/js/main.3e6622af.js",
+    "index.html": "/Portfolio-website/index.html",
+    "main.815cbb54.css.map": "/Portfolio-website/static/css/main.815cbb54.css.map",
+    "main.3e6622af.js.map": "/Portfolio-website/static/js/main.3e6622af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.815cbb54.css",
+    "static/js/main.3e6622af.js"
+  ]
+}
